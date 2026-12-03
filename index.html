@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mensch und Land – Tollensetaler Stimme (Gesamtarchiv 2009–2026)</title>
-    <meta name="description" content="Kultur- und Regionalmagazin für das Tollensetal. Vollständiges Archiv aller 76 Ausgaben der Tollensetaler Stimme (2009–2026) und aller Themenseiten.">
+    <title>Mensch und Land – Tollensetaler Stimme</title>
+    <meta name="description" content="Mensch und Land: Aktive Plattform für Kultur, Natur und Landleben am Tollensetal – mit dem Archiv der Tollensetaler Stimme (76 Ausgaben) sowie den eingebetteten Archiven Leben am Tollensetal, Freiraum Broock und Hohenbüssow.">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,33 +12,41 @@
     <!-- NAVIGATION -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">Mensch &amp; Land</a>
+            <a href="#" class="logo">Mensch und Land</a>
             <div class="nav-links" id="navLinks">
-                <a href="#archiv">Magazin-Archiv (76)</a>
-                <a href="themen/index.html">Themen (56)</a>
-                <a href="beitraege/index.html">Beiträge (21)</a>
+                <a href="#archiv">Tollensetaler Stimme - Archiv</a>
+                <a href="themen/index.html">Themen</a>
+                <a href="beitraege/index.html">Beiträge</a>
                 <a href="termine/index.html">Termine</a>
-                <a href="ade/index.html">Forum</a>
-                <a href="#kontakt">Impressum</a>
+                <a href="ade/index.html">Forum-Archiv</a>
+                <a href="archive/index.html">Archive</a>
             </div>
             <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü öffnen">☰</button>
         </div>
     </nav>
 
-    <!-- HERO SECTION -->
-    <header class="hero" style="background-image: linear-gradient(rgba(26, 16, 14, 0.65), rgba(26, 16, 14, 0.78)), url('assets/hero_tollense.jpg'); background-size: cover; background-position: center;">
-        <div class="hero-content">
-            <span class="fade-in" style="display:inline-block; letter-spacing: 2px; text-transform: uppercase; font-size: 0.85rem; color: #e4c575; margin-bottom: 0.75rem; font-weight: 600;">
-                Kultur- &amp; Regionalmagazin · Alt Tellin / Hohenbüssow
-            </span>
-            <h1 class="fade-in">Tollensetaler Stimme</h1>
-            <p class="fade-in delay-1" style="max-width: 720px; margin: 1rem auto 2rem; font-size: 1.25rem; font-style: italic;">
-                „Landleben – Geschichte und Zukunft einer gefährdeten Kulturform.“
-            </p>
-            <div class="fade-in delay-2" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                <a href="#archiv" class="btn btn-primary">Alle 76 Ausgaben (2009–2026)</a>
-                <a href="assets/pdfs/3083_Tollensetaler-Stimme-2026-08.pdf" target="_blank" class="btn btn-secondary" style="color:#fff;border-color:rgba(255,255,255,0.75);">Aktuellste Ausgabe (2026) öffnen</a>
-                <a href="themen/index.html" class="btn btn-secondary" style="color:#fff;border-color:rgba(255,255,255,0.75);">Alle 56 Themenseiten</a>
+    <!-- HERO SECTION (Original-Einstiegsfoto Maisfeld/Rollator + Briefmarke) -->
+    <header class="hero" style="background-image: linear-gradient(180deg, rgba(59, 50, 8, 0.18) 0%, rgba(31, 26, 15, 0.38) 100%), url('assets/uploads/2018/11/stoppeln-auf-maisfeld-per-rollator.jpg'); background-size: cover; background-position: center 68%;">
+        <div class="hero-original-grid">
+            <div class="hero-stamp-wrap fade-in">
+                <img src="assets/uploads/2018/11/marke.png" alt="Tollensetaler Stimme – Mensch und Land – MV tut gut Briefmarke" title="Tollensetaler Stimme – Mensch und Land – Leben im Tollensetal" class="hero-stamp" width="395" height="479">
+            </div>
+            <div class="hero-content fade-in delay-1">
+                <span style="display:inline-block; letter-spacing: 2px; text-transform: uppercase; font-size: 0.85rem; color: #f4e39c; margin-bottom: 0.6rem; font-weight: 600;">
+                    Tollensetaler Stimme · Alt Tellin / Hohenbüssow
+                </span>
+                <h1>Mensch und Land</h1>
+                <p style="font-style: italic; margin-bottom: 1rem;">
+                    „Ein unabhängiges Informationsblatt: Landleben – Geschichte und Zukunft einer gefährdeten Kulturform.“
+                </p>
+                <p style="font-size: 1rem; color: rgba(255,255,255,0.92); margin-bottom: 1.75rem;">
+                    Ohne die Verantwortung der Städter für den ländlichen Raum wird jede urbane Perspektive im Desaster enden …
+                </p>
+                <div style="display: flex; gap: 0.85rem; flex-wrap: wrap;">
+                    <a href="#archiv" class="btn btn-primary">Tollensetaler Stimme - Archiv (76)</a>
+                    <a href="assets/pdfs/3083_Tollensetaler-Stimme-2026-08.pdf" target="_blank" class="btn btn-secondary" style="color:#fff;border-color:rgba(255,255,255,0.85);">Aktuellste Ausgabe (2026)</a>
+                    <a href="#eingebettete-archive" class="btn btn-secondary" style="color:#fff;border-color:rgba(255,255,255,0.85);">Regionale Archive</a>
+                </div>
             </div>
         </div>
     </header>
@@ -46,23 +54,23 @@
     <main>
 
         <!-- INTRO CALLOUT -->
-        <section style="background-color: #f7f3ee; border-bottom: 1px solid #e5ded3; padding: 2.5rem 0;">
-            <div class="container" style="max-width: 920px; text-align: center;">
+        <section class="site-intro-strip">
+            <div class="container" style="max-width: 940px; text-align: center;">
                 <p style="font-family: var(--font-heading); font-size: 1.35rem; color: var(--color-darker); line-height: 1.6; margin-bottom: 0.5rem;">
-                    Vollständiges Online-Archiv von <strong>Mensch und Land</strong> und der <strong>Tollensetaler Stimme</strong>.
+                    <strong>Mensch und Land</strong> – die aktive Seite für Kultur, Natur und Landleben im Tollensetal.
                 </p>
-                <p style="color: #666; font-size: 1rem;">
-                    Seit August 2009. Bewahrt als wartungsfreie statische Website mit allen 76 Heften, 56 Themenseiten, 21 Beiträgen und dem historischen Forum.
+                <p style="color: #554e3f; font-size: 1rem;">
+                    Seit August 2009 begleiten wir die Region mit der <em>Tollensetaler Stimme</em> (76 Ausgaben), Themenseiten und Beiträgen – und bündeln hier zugleich die eingebetteten Archive von <em>Leben am Tollensetal</em>, <em>Freiraum Broock</em>, <em>Hohenbüssow</em> und dem historischen Forum.
                 </p>
             </div>
         </section>
 
-        <!-- SEKTION 1: DAS MAGAZIN-ARCHIV (ALLE 76 AUSGABEN) -->
+        <!-- SEKTION 1: TOLLENSETALER STIMME - ARCHIV (ALLE 76 AUSGABEN) -->
         <section id="archiv" class="section">
             <div class="container">
                 <div style="text-align: center; max-width: 820px; margin: 0 auto 2rem;">
                     <span style="color: var(--color-primary); font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; font-size: 0.85rem;">Chronik August 2009 – August 2026</span>
-                    <h2 class="section-title">Archiv der Tollensetaler Stimme</h2>
+                    <h2 class="section-title">Tollensetaler Stimme - Archiv</h2>
                     <p style="color: #666; font-size: 1.05rem;">
                         Alle 76 Ausgaben sind vollständig als PDF hinterlegt und können direkt im Browser gelesen oder heruntergeladen werden.
                     </p>
@@ -1297,7 +1305,7 @@
                 </div>
 
                 <div class="center-btn" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2.5rem;">
-                    <a href="themen/index.html" class="btn btn-primary">Alle 56 Themenseiten ansehen</a>
+                    <a href="themen/index.html" class="btn btn-primary">Alle Themen durchsuchen</a>
                     <a href="beitraege/index.html" class="btn btn-secondary">Alle 21 Blogbeiträge</a>
                     <a href="termine/index.html" class="btn btn-secondary">Historische Termine (163)</a>
                     <a href="ade/index.html" class="btn btn-secondary">Forum-Archiv (2013–2018)</a>
@@ -1305,8 +1313,64 @@
             </div>
         </section>
 
+        <!-- SEKTION 2B: EINGEBETTETE REGIONALE ARCHIVE -->
+        <section id="eingebettete-archive" class="section">
+            <div class="container">
+                <div style="text-align: center; max-width: 820px; margin: 0 auto 2rem;">
+                    <span style="display: block; color: var(--color-primary); font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; font-size: 0.85rem; margin-bottom: 0.35rem;">Unter dem Dach von Mensch und Land</span>
+                    <h2 class="section-title">Eingebettete Archive</h2>
+                    <p style="color: #554e3f; font-size: 1.05rem;">
+                        Neben unserer aktiven Hauptseite sind alle historischen Initiativen und Dokumentationen aus der Region hier direkt als Archiv abrufbar.
+                    </p>
+                </div>
+
+                <div class="embedded-archive-grid">
+                    <article class="embedded-archive-card">
+                        <div>
+                            <span class="tag">Bürgerinitiative · 2006–2021</span>
+                            <h3>Leben am Tollensetal</h3>
+                            <p>
+                                Chronik des Widerstands gegen die Megafabrik Alt Tellin, Mahnmal zur Brandkatastrophe 2021, Originaldokumente und historischer Flugblatt-Look (ehemals <em>tollensetal.org</em>).
+                            </p>
+                        </div>
+                        <div class="embedded-archive-actions">
+                            <a href="archive/tollensetal/index.html" class="btn btn-primary">Archiv öffnen</a>
+                            <a href="archive/tollensetal/original.html" class="btn btn-secondary">Flugblatt-Look</a>
+                        </div>
+                    </article>
+
+                    <article class="embedded-archive-card">
+                        <div>
+                            <span class="tag">Initiative Schloss Broock · 2017</span>
+                            <h3>Freiraum Broock (2017)</h3>
+                            <p>
+                                Alle 17 Originalbeiträge und 55 Fotografien der Bürgerinitiative zur Rettung von Schloss Broock sowie das 49-seitige Gesamtarchiv als PDF.
+                            </p>
+                        </div>
+                        <div class="embedded-archive-actions">
+                            <a href="archive/tollensetal/broock.html" class="btn btn-primary">Freiraum Broock öffnen</a>
+                            <a href="archive/tollensetal/assets/docs/Freiraum_Broock_Gesamtarchiv_2017_Mail.pdf" target="_blank" class="btn btn-secondary">PDF (8 MB)</a>
+                        </div>
+                    </article>
+
+                    <article class="embedded-archive-card">
+                        <div>
+                            <span class="tag">Dorfgeschichte · 1821</span>
+                            <h3>Hohenbüssow – „es war einmal“</h3>
+                            <p>
+                                Historische Notiz zur 1821 entsprungenen Heilquelle (Bad Hohen Büssow) und Ansichten aus dem Dorf (ehemals <em>hohenbüssow.de</em>).
+                            </p>
+                        </div>
+                        <div class="embedded-archive-actions">
+                            <a href="archive/hohenbuessow/index.html" class="btn btn-primary">Archiv öffnen</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <!-- SEKTION 3: ÜBER DAS PROJEKT -->
-        <section id="ueber-uns" class="section">
+        <section id="ueber-uns" class="section bg-light">
             <div class="container">
                 <div class="about-grid">
                     <div class="about-text">
@@ -1316,7 +1380,7 @@
                             „Wir berichten für Freunde, Bewohner und Gäste des Tollensetals seit August 2009. Damals in direktem Bezug zur ehemals größten Ferkelfabrik Europas in Alt Tellin – mit der Kraft der Landesregierung geplant und durchgedrückt für unsere Heimat.“
                         </p>
                         <p>
-                            Dieses statische Gesamtarchiv bewahrt sämtliche Ausgaben der <em>Tollensetaler Stimme</em>, alle Original-Seiten, Blogbeiträge, historischen Termine und das Diskussionsforum dauerhaft und barrierefrei.
+                            <strong>Mensch und Land</strong> bleibt unsere aktive Plattform für das Tollensetal – ergänzt um sämtliche 76 Ausgaben der <em>Tollensetaler Stimme</em>, alle Themenseiten, Blogbeiträge, historischen Termine, das Forum-Archiv sowie die eingebetteten Archive von <em>Leben am Tollensetal</em>, <em>Freiraum Broock</em> und <em>Hohenbüssow</em>.
                         </p>
                         <p style="font-style: italic; border-left: 3px solid var(--color-primary); padding-left: 1rem; color: #444;">
                             „Unser Thema bleibt das Landleben. Ohne die Verantwortung der Städter für den ländlichen Raum wird jede urbane Perspektive im Desaster enden.“
@@ -1345,7 +1409,7 @@
         </section>
 
         <!-- SEKTION 4: KONTAKT & IMPRESSUM -->
-        <section id="kontakt" class="section bg-light" style="border-top: 1px solid #e0d8cd;">
+        <section id="kontakt" class="section" style="border-top: 1px solid var(--color-border);">
             <div class="container" style="max-width: 800px;">
                 <div style="text-align: center; margin-bottom: 2rem;">
                     <h2 class="section-title">Kontakt &amp; Impressum</h2>
@@ -1359,7 +1423,7 @@
                     <p><strong>Registereintrag:</strong> Amtsgericht Stralsund, Registernummer VR 5085</p>
                     <p><strong>Adresse:</strong> Hohenbüssow 1, 17129 Alt Tellin (Mecklenburg-Vorpommern)</p>
                     <p><strong>E-Mail:</strong> <a href="mailto:info@mensch-und-land.de" style="font-weight: 600;">info@mensch-und-land.de</a></p>
-                    <p><strong>Verwandte Archive:</strong> <a href="https://tollensetal.org">tollensetal.org (Erinnerungsarchiv)</a> · <a href="https://hohenbuessow.de">hohenbüssow.de</a></p>
+                    <p><strong>Eingebettete Archive:</strong> <a href="archive/tollensetal/index.html">Leben am Tollensetal</a> · <a href="archive/tollensetal/broock.html">Freiraum Broock (2017)</a> · <a href="archive/hohenbuessow/index.html">Hohenbüssow</a> · <a href="ade/index.html">Forum-Archiv</a></p>
                     <hr style="margin: 1.5rem 0; border: 0; border-top: 1px solid #eee;">
                     <p style="font-size: 0.88rem; color: #666;">
                         <a href="impressum/index.html">Vollständiges Original-Impressum</a> ·
@@ -1376,15 +1440,16 @@
     <footer>
         <div class="container footer-content">
             <div class="footer-brand">
-                <h3>Mensch &amp; Land</h3>
+                <h3>Mensch und Land</h3>
                 <p>Kultur, Natur und Landleben am Tollensetal.</p>
             </div>
             <div class="footer-links">
-                <a href="#archiv">Magazin-Archiv</a>
-                <a href="themen/index.html">Themen &amp; Seiten</a>
+                <a href="#archiv">Tollensetaler Stimme - Archiv</a>
+                <a href="themen/index.html">Themen</a>
                 <a href="beitraege/index.html">Beiträge</a>
                 <a href="termine/index.html">Termine</a>
-                <a href="ade/index.html">Forum</a>
+                <a href="ade/index.html">Forum-Archiv</a>
+                <a href="archive/index.html">Archive</a>
                 <a href="#kontakt">Impressum</a>
             </div>
         </div>

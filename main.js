@@ -51,4 +51,46 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // Flat topic hub filtering & live search on /themen/
+    const topicFilters = document.getElementById('topicFilters');
+    const topicSearchInput = document.getElementById('topicSearchInput');
+    const topicSearchCount = document.getElementById('topicSearchCount');
+    if (topicFilters || topicSearchInput) {
+        const cards = Array.from(document.querySelectorAll('#flatTopicsGrid .flat-topic-card'));
+        let activeCat = 'all';
+
+        const applyTopicFilter = () => {
+            const query = (topicSearchInput ? topicSearchInput.value : '').trim().toLowerCase();
+            let visible = 0;
+            cards.forEach(card => {
+                const matchCat = activeCat === 'all' || card.dataset.category === activeCat;
+                const haystack = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+                const matchSearch = !query || haystack.includes(query);
+                const show = matchCat && matchSearch;
+                card.style.display = show ? 'flex' : 'none';
+                if (show) visible++;
+            });
+            if (topicSearchCount) {
+                topicSearchCount.textContent = `${visible} von ${cards.length} Einträgen`;
+            }
+        };
+
+        if (topicFilters) {
+            topicFilters.addEventListener('click', (e) => {
+                const btn = e.target.closest('.tab-btn');
+                if (!btn) return;
+                topicFilters.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                activeCat = btn.dataset.filter || 'all';
+                applyTopicFilter();
+            });
+        }
+
+        if (topicSearchInput) {
+            topicSearchInput.addEventListener('input', applyTopicFilter);
+        }
+
+        applyTopicFilter();
+    }
 });
